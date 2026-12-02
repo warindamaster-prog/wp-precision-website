@@ -1,3 +1,10 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/(engineering-solutions|manufacturing-quality-control|test-solutions-and-validations|process-improvement)(.html)?",
+      "destination": "/product-and-services",
+      "permanent": true
+    }
+  ]
 }
